@@ -49,4 +49,16 @@ public class ProductRepositoryImpl implements ProductRepository {
         return products1;
     }
 
+    @Override
+    public Product startsWith(String word) {
+        Product product = null;
+        for (Product product1 : products) {
+            String fp = "";
+            if (product1.getName().startsWith(word) || product1.getName().endsWith(word)) {
+                product = product1;
+            }
+        }
+        return product;
+    }
+
 }

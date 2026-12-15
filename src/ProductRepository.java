@@ -4,4 +4,6 @@ public interface ProductRepository {
     Product reversePriceDeleteZero(int id);
 
     List<Product> rangePrice(int from, int to , int number);
+
+    Product startsWith(String word);
 }
