@@ -4,8 +4,8 @@ import java.util.List;
 public class Main {
     public static void main(String[] args) {
         Product product = new Product(1, "abcCucumber", 100, 10 , true);
-        Product product1 = new Product(2, "Toma15ta", 200, 20 , false);
-        Product product2 = new Product(3, "Potatoabc", 300, 30, true);
+        Product product1 = new Product(2, "Toma8158ta", 2000, 20 , false);
+        Product product2 = new Product(3, "Potato1623", 3000, 30, true);
         List<Product> products = new ArrayList<>();
         products.add(product);
         products.add(product1);
@@ -17,8 +17,10 @@ public class Main {
         /*List<Product> products1 = productRepositoryImple.rangePrice(100, 400, 2);
         System.out.println(products1);*/
 
-        Product product3 = productRepositoryImple.startsWith("abc");
-        System.out.println(product3);
+        /*Product product3 = productRepositoryImple.startsWith("abc");
+        System.out.println(product3);*/
 
+        int total = productRepositoryImple.total();
+        System.out.println(total);
     }
 }
