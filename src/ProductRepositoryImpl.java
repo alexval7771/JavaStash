@@ -1,3 +1,4 @@
+import java.util.ArrayList;
 import java.util.List;
 
 public class ProductRepositoryImpl implements ProductRepository {
@@ -30,6 +31,22 @@ public class ProductRepositoryImpl implements ProductRepository {
         }
         product1.setPrice(Integer.parseInt(box1));
         return product1;
+    }
+
+    @Override
+    public List<Product> rangePrice(int from, int to , int number) {
+        List<Product> products1 = new ArrayList<>();
+        for (Product product : products) {
+            if (product.getPrice() > from && product.getPrice() < to) {
+                int box = product.getPrice() * number;
+                product.setPrice(box);
+                products1.add(product);
+            }
+        }
+        if (products1.isEmpty()) {
+            throw new ProductNotFound("Product not found in range");
+        }
+        return products1;
     }
 
 }
