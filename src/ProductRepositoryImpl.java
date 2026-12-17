@@ -84,4 +84,22 @@ public class ProductRepositoryImpl implements ProductRepository {
         return total1;
     }
 
+    @Override
+    public int amount() {
+        int amountProduct = 0;
+        for (Product product : products) {
+            int total = 0;
+            String fp = product.getName().substring(0, product.getName().length() / 2);
+            for (int i = 0; i < fp.length(); i++) {
+                if (Character.isDigit(fp.charAt(i))) {
+                    total++;
+                }
+            }
+            if (total % 2 == 0) {
+                amountProduct++;
+            }
+        }
+        return amountProduct;
+    }
+
 }
