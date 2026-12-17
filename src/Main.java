@@ -22,7 +22,10 @@ public class Main {
 
        /* int total = productRepositoryImple.total();
         System.out.println(total);*/
-        int amount = productRepositoryImple.amount();
-        System.out.println(amount);
+        /*int amount = productRepositoryImple.amount();
+        System.out.println(amount);*/
+
+        List<Product> products1 = productRepositoryImple.doubleAAndB();
+        System.out.println(products1);
     }
 }
