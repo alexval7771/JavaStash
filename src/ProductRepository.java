@@ -8,4 +8,6 @@ public interface ProductRepository {
     Product startsWith(String word);
 
     int total();
+
+    int amount();
 }
