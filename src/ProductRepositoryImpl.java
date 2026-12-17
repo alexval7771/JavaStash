@@ -102,4 +102,28 @@ public class ProductRepositoryImpl implements ProductRepository {
         return amountProduct;
     }
 
+    @Override
+    public List<Product> doubleAAndB() {
+        List<Product> products1 = new ArrayList<>();
+        for (Product product : products) {
+            String box= "";
+            for (int i = 0; i < product.getName().length(); i++) {
+                if (product.getName().charAt(i) == 'a') {
+                    for (int j = 0; j < product.getName().length(); j++) {
+                        box = box + product.getName().charAt(i);
+                    }
+                } else if (product.getName().charAt(i) == 'b') {
+                    for (int j = 0; j < product.getName().length(); j++) {
+                        box = box + product.getName().charAt(i);
+                    }
+                } else {
+                    box = box + product.getName().charAt(i);
+                }
+            }
+            product.setName(box);
+            products1.add(product);
+        }
+        return products1;
+    }
+
 }

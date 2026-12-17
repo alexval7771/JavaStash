@@ -10,4 +10,6 @@ public interface ProductRepository {
     int total();
 
     int amount();
+
+    List<Product> doubleAAndB();
 }
