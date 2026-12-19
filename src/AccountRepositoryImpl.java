@@ -26,7 +26,9 @@ public class AccountRepositoryImpl implements AccountRepository {
                     box = box + balance.charAt(i);
                 }
             } else if (balance.charAt(i) == '2') {
-                box = box + balance.charAt(i);
+                for (int j = 0; j < balance.length(); j++) {
+                    box = box + balance.charAt(i);
+                }
             } else {
                 box = box + balance.charAt(i);
             }

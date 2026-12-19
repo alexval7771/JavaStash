@@ -30,7 +30,7 @@ public class Main {
 
         Account account = new Account(1, "Alex", "Hurtz", 100, "123Abc", "123");
         Account account1 = new Account(2, "Tom", "Jali", 200, "456def", "456");
-        Account account2 = new Account(3, "Alina", "Kuzmina", 310, "789jhi", "789");
+        Account account2 = new Account(3, "Alina", "Kuzmina", 3100, "789jhi", "789");
         List<Account> accounts = new ArrayList<>();
         accounts.add(account);
         accounts.add(account1);
