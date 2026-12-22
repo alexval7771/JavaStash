@@ -84,5 +84,17 @@ public class AccountRepositoryImpl implements AccountRepository {
         }
         return accounts1;
     }
+
+    @Override
+    public Account accountBalance(int id , int number) {
+        Account account1 = null;
+        for (Account account : accounts) {
+            if (account.getId() == id) {
+                account.setBalance(number);
+                account1 = account;
+            }
+        }
+        return account1;
+    }
 }
 
