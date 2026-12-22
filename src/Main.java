@@ -37,7 +37,12 @@ public class Main {
         accounts.add(account2);
         AccountRepositoryImpl accountRepository = new AccountRepositoryImpl(accounts);
 
-        Account account3 = accountRepository.accountMax();
-        System.out.println(account3);
+        /*Account account3 = accountRepository.accountMax();
+        System.out.println(account3);*/
+        /*List<Account> accounts1 = accountRepository.lastLetter();
+        System.out.println(accounts1);*/
+
+        List<Account> accounts1 = accountRepository.balanceRange(50, 250);
+        System.out.println(accounts1);
     }
 }
