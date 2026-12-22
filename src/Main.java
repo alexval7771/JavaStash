@@ -1,3 +1,4 @@
+import javax.xml.transform.stax.StAXResult;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -42,7 +43,10 @@ public class Main {
         /*List<Account> accounts1 = accountRepository.lastLetter();
         System.out.println(accounts1);*/
 
-        List<Account> accounts1 = accountRepository.balanceRange(50, 250);
-        System.out.println(accounts1);
+        /*List<Account> accounts1 = accountRepository.balanceRange(50, 250);
+        System.out.println(accounts1);*/
+
+        Account account3 = accountRepository.accountBalance(1, 200);
+        System.out.println(account3);
     }
 }
